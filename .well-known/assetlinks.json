@@ -1,0 +1,22 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.kissanchain.debug",
+      "sha256_cert_fingerprints": [
+        "22:9D:01:EE:37:B7:26:19:C9:A0:02:2B:B2:7A:B8:0E:C4:67:77:25:23:D6:CD:AC:0F:00:9D:1E:22:11:9B:D9"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.get_login_creds"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.kissanchain",
+      "sha256_cert_fingerprints": [
+        "22:9D:01:EE:37:B7:26:19:C9:A0:02:2B:B2:7A:B8:0E:C4:67:77:25:23:D6:CD:AC:0F:00:9D:1E:22:11:9B:D9"
+      ]
+    }
+  }
+]
