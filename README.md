@@ -3,8 +3,8 @@
 This repository hosts the Digital Asset Links configuration for the KissanChain Android app.
 
 ## 🔗 Live Site
-- **GitHub Pages URL**: `https://yourusername.github.io/kissanchain-assetlinks`
-- **Asset Links**: `https://yourusername.github.io/kissanchain-assetlinks/.well-known/assetlinks.json`
+- **GitHub Pages URL**: `https://aashu1303.github.io/kissanchain-assetlinks`
+- **Asset Links**: `https://aashu1303.github.io/kissanchain-assetlinks/.well-known/assetlinks.json`
 
 ## 📱 App Configuration
 - **Package Name**: `com.example.kissanchain`
