@@ -4,7 +4,7 @@ This repository hosts the Digital Asset Links configuration for the KissanChain 
 
 ## 🔗 Live Site
 - **GitHub Pages URL**: `https://aashu1303.github.io/kissanchain`
-- **Asset Links**: `https://aashu1303.github.io/kissanchain/.well-known/assetlinks.json`
+- **Asset Links**: `https://aashu1303.github.io/.well-known/assetlinks.json`
 
 ## 📱 App Configuration
 - **Package Name**: `com.example.kissanchain`
